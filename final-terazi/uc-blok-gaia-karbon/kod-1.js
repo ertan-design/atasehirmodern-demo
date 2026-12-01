@@ -47,7 +47,7 @@ function paintWeaveCanvas(cv, fab, zoom, sunDeg, cursorX=0.5){
 
 function initSwatches(){
   $('swatchGrid').innerHTML=FABRICS.map((f,i)=>`
-    <div class="swatch ${i===curFab?'active':''}" id="sw_${i}" data-fo10="">
+    <div class="swatch ${i===curFab?'active':''}" id="sw_${i}" data-fo10="${i}">
       <canvas id="swCv_${i}" width="180" height="92"></canvas>
       <div class="swatch-meta"><b>${f.kod}</b><span>${f.ad}</span></div>
     </div>`).join('');
@@ -96,7 +96,7 @@ $('loupeCv').addEventListener('mousemove', e=>{
 // --- 2. SIFIR GOOGLE MAPS: 3B İPLİK-UFUK & ATAŞEHİR 3-BLOK WINGSUIT UÇUŞ SAHNESİ ---
 function initTowers(){
   $('towerList').innerHTML=ROUTES.map((r,i)=>`
-    <button class="tbtn ${i===curRoute?'active':''}" id="rt_${i}" data-fo11="">
+    <button class="tbtn ${i===curRoute?'active':''}" id="rt_${i}" data-fo11="${i}">
       <small>${r.kule} · Çatı +${r.cati_m}m</small>
       <strong>➔ ${r.hedef} (${r.mesafe_km} km)</strong>
       <span>${r.yasam_baglantisi}</span>

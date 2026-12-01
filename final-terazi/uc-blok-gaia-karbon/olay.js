@@ -27,9 +27,9 @@ updateResident()
 selectRoute(3)
 }));
   document.querySelectorAll('[data-fo10]').forEach(el=>el.addEventListener('click',function(event){
-pickFabric(${i})
+pickFabric(+el.getAttribute('data-fo10'))
 }));
   document.querySelectorAll('[data-fo11]').forEach(el=>el.addEventListener('click',function(event){
-selectRoute(${i})
+selectRoute(+el.getAttribute('data-fo11'))
 }));
 });
