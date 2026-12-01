@@ -1,20 +1,8 @@
 # atasehirmodern.com
 
-> Ataşehir Modern: üç kule çatı uçuşu, özgün 3B şehir ikizi, 81 m2 rölöve, sekiz yaşam arenası ve Ataşehir kent deneyimlerini tek çatıda sunan etkileşimli 3B yaşam platformu.
+> atasehirmodern.com — 4B Kuantum SDF Raymarching, Off-Axis Holodeck Işık Alanı ve 12-bant geniş gamut etkileşimli deneyim merkezi.
 
 ## Sayfalar
 
-- [Ana sayfa](https://atasehirmodern.com/): 3B kent sahnesi, üç kule çatı uçuşu ve Ataşehir Modern ana girişi.
-- [Şehir 3B](https://atasehirmodern.com/sehir.html): Etkileşimli üç boyutlu şehir ve blok yönlendirme ekranı.
-- [Üç Blok Uçuş Final](https://atasehirmodern.com/final-uc-blok-ucus/): Üç kule üzerinden Ataşehir ufuk uçuşu sahnesi.
-- [Hüseyinbey Rölöve Final](https://atasehirmodern.com/final-huseyinbey-rolove/): 81 m2 mimari rölöve ve teknik inceleme arayüzü.
-- [Sekiz Yaşam Arenası Final](https://atasehirmodern.com/final-sekiz-yasam-arenasi/): Sekiz yaşam alanı ve kent etkileşim modülü.
-- [Başka İstanbul Kazı Final](https://atasehirmodern.com/final-baska-istanbul-kazi/): Kent belleği ve katman inceleme sergisi.
-- [Deneyimler](https://atasehirmodern.com/deneyimler/): Kent ve yaşam deneyimleri koleksiyonu.
-- [Tüm Özellikler](https://atasehirmodern.com/ozellikler/): Sitedeki tüm bağımsız rota ve modüllerin kataloğu.
-
-## Komşu Adresler
-
-- [Modern Ataşehir](https://modernatasehir.com/)
-- [Ataşehir Rehberi](https://atasehir.info/)
-- [Başka İstanbul Yok](https://baskaistanbulyok.com/)
+- [Ana sayfa](https://atasehirmodern.com/): Birincil uygulama ve etkileşim sahnesi.
+- [Zirve Kuantum Galerisi](https://atasehirmodern.com/zirve/): 4B Raymarching, Ötesi-AR Holodeck ve Boulderdash arenası.
