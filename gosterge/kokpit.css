@@ -30,7 +30,8 @@ body {
   background-color: var(--panel-mat);
   background-image:
     radial-gradient(120% 70% at 50% 0%, rgb(255 255 255 / .045), transparent 60%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23g)'/%3E%3C/svg%3E");
+    repeating-linear-gradient(0deg, rgb(255 255 255 / .022) 0 1px, transparent 1px 7px),
+    repeating-linear-gradient(90deg, rgb(255 255 255 / .016) 0 1px, transparent 1px 7px);
   overflow-x: clip;
 }
 
@@ -274,7 +275,7 @@ a:focus-visible::after {
   text-align: center;
 }
 
-/* rota seçici */
+/* hızlı seçim: lamba, rota adı, noktalı öncü, kat */
 .secici {
   list-style: none;
   margin: .4rem 0 0;
@@ -300,6 +301,25 @@ a:focus-visible::after {
   color: var(--serigraf);
 }
 @media (min-width: 761px) { .secici-kolu { min-height: max(44px, calc(var(--cap) * .2)); } }
+.secici-adi {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: last baseline;
+  gap: .45rem;
+}
+.secici-adi::after {
+  content: "";
+  flex: 1 0 .6rem;
+  border-bottom: 2px dotted var(--serigraf-ikincil);
+}
+.secici-kati {
+  flex: none;
+  min-width: 2ch;
+  text-align: end;
+  color: var(--ibre-turuncu);
+  font-variant-numeric: tabular-nums;
+}
 .secici-lamba {
   flex: none;
   width: .8em;
@@ -352,28 +372,49 @@ a:focus-visible::after {
   display: grid;
   gap: .7rem;
 }
+/* menü satırı: solda ad ve tarif, sağda dar kat/kod sütunu; ad ile sağ sütun arasını noktalı öncü doldurur */
 .rota-satiri {
   display: grid;
-  grid-template-columns: 6.5rem 1fr auto;
-  grid-template-areas: "kat ad bag" "kat soz bag";
-  align-items: center;
-  column-gap: 1.2rem;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-items: start;
+  column-gap: .9rem;
   padding: .8rem 1rem;
   border-left: .3rem solid var(--ibre-yesil);
   background: rgb(255 255 255 / .025);
   scroll-margin-top: 1rem;
 }
 .rota-satiri:target { border-left-color: var(--ibre-turuncu); background: rgb(242 112 31 / .08); }
+.sol { min-width: 0; }
+.sag {
+  display: grid;
+  justify-items: end;
+  gap: .35rem;
+  text-align: end;
+}
+.rota-adi,
+.sistem-adi {
+  display: flex;
+  align-items: last baseline;
+  gap: .6rem;
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.rota-adi::after,
+.sistem-adi::after {
+  content: "";
+  flex: 1 0 1.2rem;
+  border-bottom: 2px dotted var(--serigraf-ikincil);
+}
+.rota-adi { font-size: 1.15rem; }
 .rota-kati {
-  grid-area: kat;
   font-weight: 700;
   font-size: 1.5rem;
   line-height: 1;
   color: var(--ibre-turuncu);
   font-variant-numeric: tabular-nums;
 }
-.rota-adi { grid-area: ad; margin: 0; font-weight: 700; font-size: 1.15rem; line-height: 1.3; }
-.rota-sozu { grid-area: soz; margin: .15rem 0 0; color: var(--serigraf-ikincil); }
+.rota-sozu { margin: .15rem 0 0; color: var(--serigraf-ikincil); max-width: 40rem; }
 .rota-baglantisi,
 .sistem-baglantisi {
   display: inline-flex;
@@ -388,7 +429,6 @@ a:focus-visible::after {
   text-decoration: none;
   white-space: nowrap;
 }
-.rota-baglantisi { grid-area: bag; }
 .rota-baglantisi:hover,
 .sistem-baglantisi:hover { border-color: var(--ibre-yesil); color: #fff; }
 
@@ -400,21 +440,20 @@ a:focus-visible::after {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  gap: .8rem;
+  gap: .7rem;
 }
 .sistem-gozu {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: .5rem;
-  padding: 1rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-items: start;
+  column-gap: .9rem;
+  padding: .8rem 1rem;
   border-radius: .4rem;
   box-shadow: inset 0 0 0 1px var(--panel-kenari);
   background: rgb(0 0 0 / .25);
 }
-.sistem-gozu p { margin: 0; color: var(--serigraf-ikincil); flex: 1; }
-.sistem-adi { margin: 0; font-weight: 700; font-size: 1.1rem; line-height: 1.3; }
+.sistem-gozu p { margin: .15rem 0 0; color: var(--serigraf-ikincil); max-width: 40rem; }
+.sistem-adi { font-size: 1.1rem; }
 
 .alt-kaplama {
   display: flex;
@@ -472,12 +511,14 @@ a:focus-visible::after {
   .kapakli-anahtar { grid-template-columns: auto auto; align-items: center; padding: .6rem .8rem; }
   .anahtar-govdesi { width: 2.9rem; }
   .kapakli-anahtar { align-self: start; margin-top: .4rem; }
-  .rota-satiri {
-    grid-template-columns: 1fr;
-    grid-template-areas: "kat" "ad" "soz" "bag";
-    row-gap: .3rem;
-  }
-  .rota-baglantisi { justify-self: start; margin-top: .3rem; }
+  .secici-kolu { gap: .35rem; padding-inline: .45rem; }
+  .secici-adi { gap: .25rem; overflow-wrap: anywhere; }
+  .secici-adi::after { flex-basis: .4rem; }
+  .rota-satiri, .sistem-gozu { column-gap: .6rem; padding: .7rem .75rem; }
+  .rota-adi, .sistem-adi { gap: .4rem; }
+  .rota-adi::after, .sistem-adi::after { flex-basis: .6rem; }
+  .rota-kati { font-size: 1.2rem; }
+  .rota-baglantisi, .sistem-baglantisi { padding-inline: .65rem; font-size: .88rem; }
 }
 
 @media (min-width: 761px) and (max-width: 1100px) {
@@ -486,11 +527,10 @@ a:focus-visible::after {
 
 @media (min-width: 2600px) {
   .alt-bolme { max-width: 120rem; font-size: 1.5rem; }
-  .rota-satiri { grid-template-columns: 10rem 1fr auto; }
   .rota-kati { font-size: 2.2rem; }
   .rota-adi, .sistem-adi { font-size: 1.7rem; }
   .rota-baglantisi, .sistem-baglantisi { font-size: 1.3rem; min-height: 3.4rem; }
-  .sistem-sirasi { grid-template-columns: repeat(4, 1fr); }
+  .sistem-sirasi { grid-template-columns: repeat(2, 1fr); column-gap: 1.6rem; }
   .siperlik-notu { max-width: 56rem; }
 }
 
@@ -498,8 +538,21 @@ a:focus-visible::after {
   .koruma-kapagi, .anahtar-kolu { transition-duration: .01s; }
 }
 
+/* zorunlu renkler: kapak ve yanan lamba sistemin işaret rengini (Mark) alır, sönük lamba düğme yüzü kalır */
 @media (forced-colors: active) {
-  .cerceve, .kapakli-anahtar, .secici-kolu, .alt-bolme { border: 2px solid ButtonText; }
-  .koruma-kapagi { background: Highlight; }
-  .secici-lamba { background: ButtonText; }
+  .koruma-kapagi {
+    forced-color-adjust: none;
+    background: Mark;
+    box-shadow: inset 0 0 0 2px MarkText;
+  }
+  .secici-lamba {
+    forced-color-adjust: none;
+    background: ButtonFace;
+    box-shadow: inset 0 0 0 1px ButtonText;
+  }
+  .secici-kolu:hover .secici-lamba,
+  .secici-kolu:focus-visible .secici-lamba,
+  .secici-kolu[aria-current="true"] .secici-lamba { background: Mark; }
+  .secici-kolu { outline: 1px solid ButtonText; outline-offset: -1px; }
+  .alt-bolme { outline: 1px dashed CanvasText; outline-offset: -1px; }
 }
