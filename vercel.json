@@ -40,6 +40,17 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "missing": [
+        {
+          "type": "query",
+          "key": "eski"
+        }
+      ],
+      "destination": "/gosterge/",
+      "permanent": false
+    },
+    {
       "destination": "/",
       "permanent": false,
       "source": "/atasehir-kent-pilot.html"
