@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<link href="/llms.txt" title="Özet kart → llms.txt" rel="alternate" type="text/plain">
+<link href="/llms.txt" rel="alternate" type="text/plain">
 <meta name="description" content="Ataşehir Modern kent pilotunun menüsü: Arya, Beste ve Opera çatılarından Watergarden, Finanskent ve Maltepe Sahil rotaları; yanında hız, ufuk, irtifa ve pusula göstergeleri. Google Maps olmadan kurulmuş özgün 3B kent ikizi.">
 <meta name="theme-color" content="#10141a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2312161c'/%3E%3Ccircle cx='32' cy='32' r='25' fill='%23f1eee6' stroke='%23090d13' stroke-width='4'/%3E%3Cpath d='M8 34h48' stroke='%23f2701f' stroke-width='4'/%3E%3Cpath d='M14 30h12l4 5M50 30H38l-4 5' stroke='%2322a35a' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -30,29 +30,29 @@
 
 <main>
   <section class="kokpit" aria-label="Gösterge paneli">
-    <section class="yuva yuva-hiz" aria-labelledby="ad-hiz">
-      <h2 class="serigraf" id="ad-hiz">Hız</h2>
+    <figure class="yuva yuva-hiz">
+      <figcaption class="serigraf">Hız</figcaption>
       <div class="montaj-plakasi">
         <canvas class="tuval" id="tuval-hiz" width="320" height="320" role="img" aria-label="Hız göstergesi: süzülüşün imlecinle hızlanır.">Süzülüşün temposu sende.</canvas>
       </div>
-    </section>
+    </figure>
 
-    <section class="yuva yuva-ufuk" aria-labelledby="ad-ufuk">
-      <h2 class="serigraf" id="ad-ufuk">Ufuk</h2>
+    <figure class="yuva yuva-ufuk">
+      <figcaption class="serigraf">Ufuk</figcaption>
       <div class="montaj-plakasi">
         <canvas class="tuval" id="tuval-ufuk" width="320" height="320" role="img" aria-label="Yapay ufuk: imleci ya da parmağını gezdir, kentin silueti seninle yatar.">Üç kulenin silueti seninle yatar.</canvas>
       </div>
-    </section>
+    </figure>
 
-    <section class="yuva yuva-irtifa" aria-labelledby="ad-irtifa">
-      <h2 class="serigraf" id="ad-irtifa">İrtifa</h2>
+    <figure class="yuva yuva-irtifa">
+      <figcaption class="serigraf">İrtifa</figcaption>
       <div class="montaj-plakasi">
         <canvas class="tuval" id="tuval-irtifa" width="320" height="320" role="img" aria-label="Altimetre: kat ölçeği; işaretler 25, 35 ve 43. katlarda.">Çatılar 25, 35 ve 43. katta.</canvas>
       </div>
-    </section>
+    </figure>
 
-    <section class="yuva yuva-anahtar" aria-labelledby="ad-anahtar">
-      <h2 class="serigraf" id="ad-anahtar">Arşiv</h2>
+    <div class="yuva yuva-anahtar">
+      <p class="serigraf">Arşiv</p>
       <a class="kapakli-anahtar" href="/?eski=1">
         <span class="anahtar-govdesi" aria-hidden="true">
           <span class="anahtar-kolu"></span>
@@ -60,23 +60,23 @@
         </span>
         <span class="anahtar-yazisi">Önceki site</span>
       </a>
-    </section>
+    </div>
 
-    <section class="yuva yuva-pusula" aria-labelledby="ad-pusula">
-      <h2 class="serigraf" id="ad-pusula">Pusula</h2>
+    <figure class="yuva yuva-pusula">
+      <figcaption class="serigraf">Pusula</figcaption>
       <div class="montaj-plakasi">
         <canvas class="tuval" id="tuval-pusula" width="320" height="320" role="img" aria-label="Yön göstergesi: imlecin yatay konumu burnu çevirir.">K, D, G, B; yön senin elinde.</canvas>
       </div>
-    </section>
+    </figure>
 
-    <section class="yuva yuva-rota" aria-labelledby="ad-rota">
+    <nav class="yuva yuva-rota" aria-labelledby="ad-rota">
       <h2 class="serigraf" id="ad-rota">Hızlı seçim</h2>
       <ul class="secici">
         <li><a class="secici-kolu" href="#rota-arya" data-kat="25"><span class="secici-lamba" aria-hidden="true"></span><span class="secici-adi">Arya → Watergarden</span><span class="secici-kati">25</span></a></li>
         <li><a class="secici-kolu" href="#rota-beste" data-kat="35"><span class="secici-lamba" aria-hidden="true"></span><span class="secici-adi">Beste → Finanskent</span><span class="secici-kati">35</span></a></li>
         <li><a class="secici-kolu" href="#rota-opera" data-kat="43"><span class="secici-lamba" aria-hidden="true"></span><span class="secici-adi">Opera → Maltepe Sahil</span><span class="secici-kati">43</span></a></li>
       </ul>
-    </section>
+    </nav>
   </section>
 
   <section class="alt-bolme" id="ucus-plani" aria-labelledby="ad-plan" tabindex="-1">
@@ -118,12 +118,12 @@
 
   <section class="alt-bolme" id="ibre-sozlugu" aria-labelledby="ad-sozluk">
     <h2 class="panel-etiketi" id="ad-sozluk">Masadaki göstergeler</h2>
-    <ul class="anlam-listesi">
-      <li><strong>Hız.</strong> Süzülüşün temposu; imleci ya da sayfayı ne kadar çabuk oynatırsan ibre o kadar yükselir.</li>
-      <li><strong>Ufuk.</strong> Kentin silueti alt yarıda durur; fareyle ya da parmağınla eğdiğinde üç kule seninle yatar.</li>
-      <li><strong>İrtifa.</strong> Kat ölçer. Sayfanın başı 43. kat çatısıdır; aşağı indikçe sokak seviyesine alçalırsın. Hızlı seçim, ibreyi o bloğun katına götürür.</li>
-      <li><strong>Pusula.</strong> Burnu imlecin yatay konumu çevirir; harita karosu yok, yön senin elinde.</li>
-    </ul>
+    <dl class="anlam-listesi">
+      <div class="anlam-satiri"><dt class="anlam-adi">Hız.</dt> <dd class="anlam-tanimi">Süzülüşün temposu; imleci ya da sayfayı ne kadar çabuk oynatırsan ibre o kadar yükselir.</dd></div>
+      <div class="anlam-satiri"><dt class="anlam-adi">Ufuk.</dt> <dd class="anlam-tanimi">Kentin silueti alt yarıda durur; fareyle ya da parmağınla eğdiğinde üç kule seninle yatar.</dd></div>
+      <div class="anlam-satiri"><dt class="anlam-adi">İrtifa.</dt> <dd class="anlam-tanimi">Kat ölçer. Sayfanın başı 43. kat çatısıdır; aşağı indikçe sokak seviyesine alçalırsın. Hızlı seçim, ibreyi o bloğun katına götürür.</dd></div>
+      <div class="anlam-satiri"><dt class="anlam-adi">Pusula.</dt> <dd class="anlam-tanimi">Burnu imlecin yatay konumu çevirir; harita karosu yok, yön senin elinde.</dd></div>
+    </dl>
   </section>
 
   <section class="alt-bolme" id="sistemler" aria-labelledby="ad-sistem">
@@ -164,7 +164,7 @@
 <footer class="alt-kaplama">
   <strong class="tescil">Ataşehir Modern</strong>
   <ul class="son-kontrol" aria-label="Kapanış kontrolü">
-    <li><a href="/llms.txt">Özet kart → llms.txt</a></li>
+    <li><a href="/llms.txt">llms.txt</a></li>
   </ul>
 </footer>
 <script src="/gosterge/ibre.js"></script>

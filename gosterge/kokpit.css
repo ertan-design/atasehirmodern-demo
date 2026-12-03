@@ -72,7 +72,7 @@ a:focus-visible::after{
   display:grid;grid-template-columns:repeat(3,var(--cap));justify-content:center;
   column-gap:clamp(1rem,3vw,4rem);row-gap:.8rem;padding:1.6rem 1rem 2rem;
 }
-.yuva{display:grid;grid-template-rows:auto 1fr;justify-items:center;align-items:start;gap:.35rem;min-width:0}
+.yuva{display:grid;grid-template-rows:auto 1fr;justify-items:center;align-items:start;gap:.35rem;min-width:0;margin:0}
 .serigraf{
   margin:0;display:flex;align-items:center;justify-content:center;gap:.55rem;width:100%;
   font-weight:700;font-size:clamp(.78rem,.7rem + .3vw,1.7rem);line-height:1.2;letter-spacing:.1em;text-transform:uppercase;
@@ -203,7 +203,9 @@ a:focus-visible::after{
 }
 .rota-baglantisi:hover,.sistem-baglantisi:hover{border-color:var(--ibre-yesil);color:#fff}
 .anlam-listesi{margin:0;padding-left:1.2rem;display:grid;gap:.5rem;max-width:54rem}
-.anlam-listesi strong{color:var(--ibre-yesil);letter-spacing:.04em}
+.anlam-satiri{display:list-item}
+.anlam-adi{float:left;margin:0 .295em 0 0;font-weight:700;color:var(--ibre-yesil);letter-spacing:.04em}
+.anlam-tanimi{margin:0}
 .sistem-sirasi{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
 .sistem-gozu{
   display:grid;grid-template-columns:minmax(0,1fr) max-content;align-items:start;column-gap:.9rem;
