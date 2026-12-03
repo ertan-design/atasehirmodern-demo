@@ -29,7 +29,7 @@ body {
   line-height: 1.55;
   background-color: var(--panel-mat);
   background-image:
-    radial-gradient(120% 70% at 50% 0%, rgb(255 255 255 / .045), transparent 60%),
+    radial-gradient(85% 55% at 64% -6%, rgb(255 255 255 / .05), transparent 72%),
     repeating-linear-gradient(0deg, rgb(255 255 255 / .022) 0 1px, transparent 1px 7px),
     repeating-linear-gradient(90deg, rgb(255 255 255 / .016) 0 1px, transparent 1px 7px);
   overflow-x: clip;
