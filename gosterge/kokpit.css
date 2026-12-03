@@ -10,8 +10,6 @@
   --ibre-turuncu:#f2701f;
   --percin-isik:#6d6d6d;
   --percin-golge:#03070d;
-  --kapak-kirmizi:#c8262c;
-  --kapak-beyaz:#f4f1ea;
   --pano-damgasi:"Tw Cen MT Condensed","Tw Cen MT",sans-serif;
   --cap:min(24vw,calc((100svh - 17.5rem) / 2),40rem);
   --kucuk-cap:calc(var(--cap) * .78);
@@ -130,22 +128,9 @@ a:focus-visible::after{
   border-radius:40% 40% 20% 20%;background:linear-gradient(90deg,#8f8f8f,#e6e6e6 45%,#7a7a7a);
   transform-origin:50% 100%;rotate:x 0deg;transition:rotate .35s ease-out;
 }
-.koruma-kapagi{
-  position:absolute;inset:-6% -10% 6%;border-radius:.45rem .45rem .3rem .3rem;
-  background:
-    linear-gradient(rgba(255,255,255,.3),rgba(255,255,255,0) 45%),
-    repeating-linear-gradient(-45deg,var(--kapak-kirmizi) 0 .42rem,var(--kapak-beyaz) .42rem .84rem);
-  box-shadow:inset 0 0 0 2px var(--kapak-kirmizi),0 .25rem .5rem rgba(0,0,0,.55);
-  transform-origin:50% 0;transition:transform .45s cubic-bezier(.34,1.25,.64,1);
-}
-.koruma-kapagi::after{ /* kapak tutamağı */
-  content:"";position:absolute;left:22%;right:22%;bottom:8%;height:.32rem;border-radius:.2rem;
-  background:var(--kapak-kirmizi);
-}
-.kapakli-anahtar:hover .koruma-kapagi,.kapakli-anahtar:focus-visible .koruma-kapagi{transform:rotateX(-100deg)}
 .kapakli-anahtar:hover .anahtar-kolu,.kapakli-anahtar:focus-visible .anahtar-kolu{rotate:x -35deg}
 .anahtar-yazisi{
-  font-weight:700;font-size:clamp(.85rem,.75rem + .3vw,1.8rem);line-height:1.15;letter-spacing:.06em;text-transform:uppercase;
+  font-weight:700;font-size:clamp(.85rem,.75rem + .3vw,1.8rem);line-height:1.15;letter-spacing:.06em;
   color:var(--serigraf);text-align:center;
 }
 
@@ -267,7 +252,6 @@ a:focus-visible::after{
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
 @media (forced-colors:active){
-  .koruma-kapagi{background:Mark;box-shadow:inset 0 0 0 2px MarkText}
   .secici-lamba{background:ButtonFace;box-shadow:inset 0 0 0 1px ButtonText}
   .secici-kolu:hover .secici-lamba,.secici-kolu:focus-visible .secici-lamba,.secici-kolu[aria-current="true"] .secici-lamba{background:Mark}
   .secici-kolu{outline:1px solid ButtonText;outline-offset:-1px}

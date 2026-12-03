@@ -229,14 +229,14 @@
     // siluet: alçak bloklar ve üç kule (25, 35, 43 kat oranında)
     c.fillStyle = kadranBoyasi.kule;
     const alcak = [[-.95, .1], [-.82, .16], [-.7, .08], [-.36, .12], [-.22, .07], [.08, .1], [.26, .14], [.72, .09], [.86, .13]];
-    for (const [x, h] of alcak) c.fillRect(x * R, -h * R, R * .13, h * R);
+    alcak.forEach(([x, h]) => c.fillRect(x * R, -h * R, R * .13, h * R));
     const kuleBoyu = kat => kat / 43 * R * .52;
     const kuleler = [[-.6, 25], [.36, 35], [.55, 43]];
-    for (const [x, kat] of kuleler) {
+    kuleler.forEach(([x, kat]) => {
       const h = kuleBoyu(kat);
       c.fillRect(x * R, -h, R * .1, h);
       c.fillRect(x * R + R * .035, -h - R * .05, R * .03, R * .05);
-    }
+    });
 
     // ufuk çizgisi
     c.fillStyle = kadranBoyasi.turuncu;
@@ -320,7 +320,7 @@
     for (let v = 0; v < 50; v += 5) rakam(c, R, String(v), katAcisi(v), .58, .13, kadranBoyasi.cizgi);
 
     const bloklar = [[25, "1"], [35, "2"], [43, "3"]];
-    for (const [kat, ad] of bloklar) {
+    bloklar.forEach(([kat, ad]) => {
       const a = katAcisi(kat) - Math.PI / 2;
       const etkin = Math.abs(gorunen.secilenKat - kat) < .5;
       c.save();
@@ -334,7 +334,7 @@
       c.fill();
       c.restore();
       rakam(c, R, ad, katAcisi(kat), .43, .085, etkin ? kadranBoyasi.turuncu : kadranBoyasi.yesil);
-    }
+    });
 
     ortaYazi(c, R, "KAT", -.24, .1, kadranBoyasi.cizgi);
     ortaYazi(c, R, "ÇATI → SOKAK", .28, .06, "#5a5a5a");
