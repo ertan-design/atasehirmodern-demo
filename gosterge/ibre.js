@@ -14,13 +14,13 @@
   const kadranBoyasi = {
     yuzAcik: "#fbf9f3",
     yuzKoyu: "#d9d5c9",
-    cizgi: "#161616",
+    cizgi: "#14181e",
     yesil: "#22a35a",
     turuncu: "#f2701f",
-    asfalt: "#272727",
-    asfaltDerin: "#1a1a1a",
-    kule: "#121212",
-    bilezik: "#0b0b0b",
+    asfalt: "#25292f",
+    asfaltDerin: "#181c22",
+    kule: "#10141a",
+    bilezik: "#090d13",
     kemik: "#f1eee6"
   };
 

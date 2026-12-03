@@ -1,14 +1,14 @@
 :root {
-  --panel-mat: #141414;
-  --panel-koyu: #0a0a0a;
-  --panel-kenari: #262626;
+  --panel-mat: #12161c;
+  --panel-koyu: #080c12;
+  --panel-kenari: #24282e;
   --kadran-yuzu: #f1eee6;
   --serigraf: #eceae3;
   --serigraf-ikincil: #a9a69d;
   --ibre-yesil: #22a35a;
   --ibre-turuncu: #f2701f;
   --percin-isik: #6d6d6d;
-  --percin-golge: #050505;
+  --percin-golge: #03070d;
   --kapak-kirmizi: #c8262c;
   --kapak-beyaz: #f4f1ea;
   --cap: min(24vw, calc((100svh - 17.5rem) / 2), 40rem);
@@ -59,7 +59,7 @@ a:focus-visible::after {
   padding: .7rem 1rem;
   min-height: 44px;
   background: var(--kadran-yuzu);
-  color: #111;
+  color: #0f1319;
   font-weight: 700;
   font-size: .95rem;
   line-height: 1.2;
@@ -73,7 +73,7 @@ a:focus-visible::after {
 .siperlik {
   position: relative;
   padding: 1.4rem clamp(1rem, 4vw, 4rem) 1.6rem;
-  background: linear-gradient(#060606, #0e0e0e 85%);
+  background: linear-gradient(#04080e, #0c1016 85%);
   border-bottom-left-radius: 50% 1.6rem;
   border-bottom-right-radius: 50% 1.6rem;
   box-shadow: 0 .9rem 1.6rem rgb(0 0 0 / .65);
@@ -88,7 +88,7 @@ a:focus-visible::after {
   font-weight: 700;
   font-size: clamp(1.85rem, 1rem + 3vw, 7.5rem);
   line-height: 1.02;
-  letter-spacing: -.015em;
+  letter-spacing: .03em;
   color: var(--serigraf);
 }
 .siperlik-notu {
@@ -152,7 +152,7 @@ a:focus-visible::after {
     radial-gradient(circle at 91% 9%, var(--percin-isik) 0 1.6%, var(--percin-golge) 2.4%, transparent 2.6%),
     radial-gradient(circle at 9% 91%, var(--percin-isik) 0 1.6%, var(--percin-golge) 2.4%, transparent 2.6%),
     radial-gradient(circle at 91% 91%, var(--percin-isik) 0 1.6%, var(--percin-golge) 2.4%, transparent 2.6%),
-    linear-gradient(145deg, #222, #0d0d0d);
+    linear-gradient(145deg, #20242a, #0b0f15);
   box-shadow: inset 0 1px 0 rgb(255 255 255 / .08), 0 .4rem .9rem rgb(0 0 0 / .6);
   display: grid;
   place-items: center;
@@ -162,8 +162,8 @@ a:focus-visible::after {
   position: absolute;
   inset: 5%;
   border-radius: 50%;
-  background: radial-gradient(circle, #1b1b1b 62%, #040404 70%);
-  box-shadow: inset 0 0 0 .2rem #2c2c2c;
+  background: radial-gradient(circle, #191d23 62%, #02060c 70%);
+  box-shadow: inset 0 0 0 .2rem #2a2e34;
 }
 .tuval {
   position: relative;
@@ -184,10 +184,10 @@ a:focus-visible::after {
     padding: 19%;
     overflow: hidden;
     background:
-      radial-gradient(circle closest-side at 50% 50%, var(--kadran-yuzu) 0 74%, #161616 74.5% 76%, transparent 76.5%),
-      repeating-conic-gradient(from -1deg, #161616 0 2deg, transparent 2deg 30deg),
+      radial-gradient(circle closest-side at 50% 50%, var(--kadran-yuzu) 0 74%, #14181e 74.5% 76%, transparent 76.5%),
+      repeating-conic-gradient(from -1deg, #14181e 0 2deg, transparent 2deg 30deg),
       radial-gradient(circle at 38% 34%, var(--kadran-yuzu), #d4d0c4);
-    color: #161616;
+    color: #14181e;
     font-weight: 700;
     font-size: clamp(.8rem, .6rem + .55vw, 1.6rem);
     line-height: 1.3;
@@ -218,8 +218,8 @@ a:focus-visible::after {
   width: max(3.6rem, calc(var(--cap) * .3));
   aspect-ratio: 3 / 4;
   border-radius: .35rem;
-  background: radial-gradient(circle at 50% 62%, #3a3a3a 0 18%, #161616 19% 30%, #0c0c0c 31%);
-  box-shadow: inset 0 0 0 2px #2b2b2b;
+  background: radial-gradient(circle at 50% 62%, #3a3a3a 0 18%, #14181e 19% 30%, #0a0e14 31%);
+  box-shadow: inset 0 0 0 2px #292d33;
   perspective: 9rem;
 }
 .anahtar-kolu {
@@ -291,7 +291,7 @@ a:focus-visible::after {
   min-height: 44px;
   padding: .45rem .8rem;
   border-radius: .4rem;
-  background: linear-gradient(#1c1c1c, #101010);
+  background: linear-gradient(#1a1e24, #0e1218);
   box-shadow: inset 0 0 0 1px var(--panel-kenari);
   font-weight: 700;
   font-size: clamp(.85rem, .75rem + .3vw, 1.9rem);
@@ -328,7 +328,7 @@ a:focus-visible::after {
     radial-gradient(circle at calc(100% - 1rem) 1rem, var(--percin-isik) 0 .2rem, var(--percin-golge) .3rem, transparent .34rem),
     radial-gradient(circle at 1rem calc(100% - 1rem), var(--percin-isik) 0 .2rem, var(--percin-golge) .3rem, transparent .34rem),
     radial-gradient(circle at calc(100% - 1rem) calc(100% - 1rem), var(--percin-isik) 0 .2rem, var(--percin-golge) .3rem, transparent .34rem),
-    linear-gradient(#181818, #121212);
+    linear-gradient(#161a20, #10141a);
   box-shadow: inset 0 0 0 1px var(--panel-kenari);
 }
 .panel-etiketi {
@@ -392,8 +392,8 @@ a:focus-visible::after {
 .rota-baglantisi:hover,
 .sistem-baglantisi:hover { border-color: var(--ibre-yesil); color: #fff; }
 
-.okuma-listesi { margin: 0; padding-left: 1.2rem; display: grid; gap: .5rem; max-width: 54rem; }
-.okuma-listesi strong { color: var(--ibre-yesil); letter-spacing: .04em; }
+.anlam-listesi { margin: 0; padding-left: 1.2rem; display: grid; gap: .5rem; max-width: 54rem; }
+.anlam-listesi strong { color: var(--ibre-yesil); letter-spacing: .04em; }
 
 .sistem-sirasi {
   list-style: none;
@@ -426,7 +426,7 @@ a:focus-visible::after {
   color: var(--serigraf-ikincil);
   font-size: .95rem;
 }
-.kaplama-adi {
+.tescil {
   color: var(--serigraf);
   letter-spacing: .08em;
   text-transform: uppercase;
